@@ -1,0 +1,6 @@
+{
+  "name": "GuildStore — Discord Invite Storefront",
+  "description": "Discord invite-only product storefront bot, atomic SQLite transaction layer, voice time tracker, and OAuth2-protected Owner Dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
